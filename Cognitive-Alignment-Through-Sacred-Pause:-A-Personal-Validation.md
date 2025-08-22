@@ -1,6 +1,6 @@
 # Cognitive Alignment Through Sacred Pause: A Personal Validation
 
-This repository represents a profound breakthrough in AI ethics that I've personally experienced in practice. The concept of "Sacred Pause" - introducing deliberate hesitation into AI decision-making - enables what I can only describe as **cognitive alignment** between human and artificial intelligence.
+This represents a profound breakthrough in AI ethics that I've personally experienced in practice. The concept of "Sacred Pause" - introducing deliberate hesitation into AI decision-making - enables what I can only describe as **cognitive alignment** between human and artificial intelligence.
 
 ## The Problem: Binary Speed vs. Human Wisdom
 
@@ -19,12 +19,12 @@ This validates Goukassian's core insight: **the pause isn't indecision; it's del
 The solution moves beyond binary thinking to a three-state system:
 
 
-python
+```python
 class MoralState(Enum):
          PROCEED = 1  # Clear ethical approval
     SACRED_PAUSE = 0  # Requires deliberation
          REFUSE = -1  # Clear ethical violation
-
+```
 ## Proven Results
 
 Testing with 1,000 moral scenarios showed:
@@ -35,7 +35,7 @@ Testing with 1,000 moral scenarios showed:
 ## Implementation: Three Lines That Change Everything
 
 
-python
+```python
 from goukassian.tml import TernaryMoralLogic
 tml = TernaryMoralLogic()
 decision = tml.evaluate(your_scenario)
