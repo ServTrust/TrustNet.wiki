@@ -1,4 +1,5 @@
-Welcome to the TrustNet wiki!
+Welcome to the TrustNet wiki!  [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/ServTrust/TrustNet)
+
 
 
 TrustNet is not just a technical framework — it is a **living experiment in the co-evolution of diverse natures**.
@@ -7,6 +8,7 @@ Definition
 TrustNet is a decentralized framework for building resilient, adaptive systems that foster collaboration across diverse communities and organizational structures. It operates as both a technical protocol and a social experiment, enabling different groups to establish trust, coordinate resources, and evolve governance patterns through shared stewardship and consensus mechanisms.
 
 At its core, TrustNet facilitates the "co-evolution of diverse natures" — allowing different cultural, economic, and organizational approaches to interact, learn from each other, and adapt while maintaining their distinct characteristics. Rather than imposing uniform standards, it provides the infrastructure for heterogeneous systems to interface and collaborate effectively.
+
 
 Contribute:
 
