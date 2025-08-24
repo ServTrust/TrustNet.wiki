@@ -25,7 +25,7 @@ class MoralState(Enum):
     SACRED_PAUSE = 0  # Requires deliberation
          REFUSE = -1  # Clear ethical violation
 ```
-## Results Goukassian found:
+## Results Goukassian found
 
 Testing with 1,000 moral scenarios showed:
 - **68% reduction** in harmful decisions
