@@ -4,7 +4,7 @@ This represents a profound breakthrough in AI ethics that I've personally experi
 
 ## The Problem: Binary Speed vs. Human Wisdom
 
-As detailed in Lev Goukassian's groundbreaking work "[The Code That Could Save Lives - Written While Fighting For Mine](https://hackernoon.com)", current AI systems operate like binary switches - instant decisions without the natural human tendency to pause, deliberate, and reflect on complex moral choices.
+Lev Goukassian's groundbreaking work outlines how current AI systems operate like binary switches - instant decisions without the natural human tendency to pause, deliberate, and reflect on complex moral choices.
 
 The disconnect is profound: we've built AI to respond in milliseconds to decisions that humans would naturally agonize over.
 
@@ -25,7 +25,7 @@ class MoralState(Enum):
     SACRED_PAUSE = 0  # Requires deliberation
          REFUSE = -1  # Clear ethical violation
 ```
-## Proven Results
+## Results Goukassian claims:
 
 Testing with 1,000 moral scenarios showed:
 - **68% reduction** in harmful decisions
