@@ -25,7 +25,7 @@ class MoralState(Enum):
     SACRED_PAUSE = 0  # Requires deliberation
          REFUSE = -1  # Clear ethical violation
 ```
-## Results Goukassian claims:
+## Results Goukassian found:
 
 Testing with 1,000 moral scenarios showed:
 - **68% reduction** in harmful decisions
@@ -41,7 +41,7 @@ tml = TernaryMoralLogic()
 decision = tml.evaluate(your_scenario)
 ```
 
-Why This Matters: Beyond Technical Innovation
+## Why This Matters: Beyond Technical Innovation
 Every AI decision affects real human lives - medical diagnoses, loan approvals, content moderation, criminal justice recommendations. The Sacred Pause introduces wisdom through hesitation, enabling cognitive alignment where human and artificial intelligence work together on complex moral terrain.
 
 Open Source Resources
@@ -49,9 +49,11 @@ Open Source Resources
 	* Live Demo: [fractonicmind.github.io/TernaryLogic](https://fractonicmind.github.io/TernaryLogic)
 	* Contact: leogouk@gmail.com
 
-The Movement Forward
+## The Movement Forward
 This isn't just about AI safety - it's about building technology that reflects the best of human wisdom. The Sacred Pause creates space for the kind of thoughtful deliberation that complex moral decisions deserve.
 
 As Goukassian notes in his powerful conclusion: "The Sacred Pause isn't just about AI safety. It's about building technology that reflects the best of human wisdom - our ability to stop, think, and choose carefully when it matters most."
 
 The cognitive alignment I've experienced validates this approach. When AI systems pause and think alongside us, they become partners in wisdom rather than just computational tools.
+
+Janek - initial contributor
